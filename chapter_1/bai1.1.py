@@ -1,5 +1,5 @@
-a = float(input("nhập a: "))
-b = float(input("nhập b: "))
+a = int(input("nhập a: "))
+b = int(input("nhập b: "))
 
 print(a, "+", b, "=", a+b)
 print(a, "-", b, "=", a-b)
